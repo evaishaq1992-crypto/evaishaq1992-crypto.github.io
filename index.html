@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Eva Ishaq: AI, machine learning and web projects.">
+  <title>Eva Ishaq | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo">Eva Ishaq<span>.</span></a>
+      <button class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-btn" type="button" aria-label="Switch to light mode">☀</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <p class="eyebrow">AI &amp; Web Developer</p>
+      <h1>Hi, I'm <span class="gradient">Eva Ishaq</span>.<br><span>I build intelligent web applications.</span></h1>
+      <p class="tagline">Projects in healthcare, machine learning and computer vision, from the first idea to working software.</p>
+      <div class="actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="https://github.com/evaishaq1992-crypto" class="btn" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+      <dl class="stats">
+        <div><dt>Featured projects</dt><dd>5</dd></div>
+        <div><dt>Main focus</dt><dd>AI + Web</dd></div>
+        <div><dt>Cloud deployment</dt><dd>Azure</dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <p class="eyebrow">Who I am</p>
+      <h2>About me</h2>
+      <div class="about">
+        <p class="about-text">I am a <strong>Computer Science graduate</strong> with a strong interest in
+          Software Development, Artificial Intelligence, and Machine Learning. I have practical experience
+          in Python, PHP, and backend development, along with training in AI/ML and Cloud Computing.
+          I enjoy learning new technologies and building innovative solutions to real-world problems.</p>
+        <ul class="highlights">
+          <li><span>Education</span>Computer Science graduate</li>
+          <li><span>Experience</span>Python, PHP, backend development</li>
+          <li><span>Training</span>AI/ML and Cloud Computing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <p class="eyebrow">What I use</p>
+      <h2>Skills</h2>
+      <div class="skills">
+        <article>
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+          <h3>Frontend</h3>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React</li></ul>
+        </article>
+        <article>
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div>
+          <h3>Backend</h3>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>Python</li><li>PHP</li><li>Flask</li><li>MySQL</li></ul>
+        </article>
+        <article>
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+          <h3>AI and Vision</h3>
+          <ul class="tags"><li>Scikit-learn</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li></ul>
+        </article>
+        <article>
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/></svg></div>
+          <h3>Deployment</h3>
+          <ul class="tags"><li>Docker</li><li>Azure Container Apps</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <p class="eyebrow">What I have built</p>
+      <h2>Featured projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI / ML</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+
+      <div class="projects">
+        <article class="card" data-category="web ai">
+          <div class="banner teal"><span class="badge">Full stack</span><span class="emoji" aria-hidden="true">🏥</span></div>
+          <h3>Smart Healthcare Management</h3>
+          <p>Healthcare platform with Admin, Doctor and Patient roles, appointment booking,
+            a live dashboard and an AI health assistant.</p>
+          <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Azure</li></ul>
+          <div class="links">
+            <a href="https://github.com/evaishaq1992-crypto/healthcare-management" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web ai">
+          <div class="banner rose"><span class="badge">Machine learning</span><span class="emoji" aria-hidden="true">🫀</span></div>
+          <h3>Heart Risk Predictor</h3>
+          <p>Flask app that estimates heart disease risk from clinical inputs using machine
+            learning and keeps a history of predictions. For learning, not medical diagnosis.</p>
+          <ul class="tags"><li>Python</li><li>Flask</li><li>Scikit-learn</li></ul>
+          <div class="links">
+            <a href="https://github.com/evaishaq1992-crypto/Heart-Risk-Predictor" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ai">
+          <div class="banner violet"><span class="badge">Computer vision</span><span class="emoji" aria-hidden="true">🎭</span></div>
+          <h3>Face Emotion Analyzer</h3>
+          <p>Tracks facial landmarks from a webcam and classifies expressions such as happy,
+            sad, angry, surprise and neutral in real time.</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li></ul>
+          <div class="links">
+            <a href="https://github.com/evaishaq1992-crypto/Real-Time-Face-Emotion-Analyzer" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web ai">
+          <div class="banner amber"><span class="badge">Web app</span><span class="emoji" aria-hidden="true">🎬</span></div>
+          <h3>CineMind AI Engine</h3>
+          <p>Movie discovery app with natural language search, mood and genre filters and a
+            hybrid recommendation engine that runs in the browser.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a href="https://github.com/evaishaq1992-crypto/CineMind-AI-Engine" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <div class="banner blue"><span class="badge">E-commerce</span><span class="emoji" aria-hidden="true">💎</span></div>
+          <h3>Satti Gem Store</h3>
+          <p>Online gemstone shop with user accounts, product pages and reviews, a shopping
+            basket, checkout and an admin dashboard for managing products.</p>
+          <ul class="tags"><li>PHP</li><li>MySQL</li><li>CSS3</li><li>Cloudinary</li></ul>
+          <div class="links">
+            <a href="https://github.com/evaishaq1992-crypto/gemstore" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's connect</h2>
+      <p>Interested in working together or have a question about a project?</p>
+      <a href="https://github.com/evaishaq1992-crypto" class="btn btn-primary" target="_blank" rel="noopener">Find me on GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Eva Ishaq</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
